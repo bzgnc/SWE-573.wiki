@@ -22,6 +22,8 @@
 
 **Acceptance Criteria:**
 
+- Results include articles containing the term "arteria thyroidea inferior" with its words in order.
+- When clicked on, all articles direct to its related page.
 -
 
 # Scenario 3: Tagging Articles
