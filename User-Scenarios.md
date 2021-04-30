@@ -1,11 +1,20 @@
 # Scenario 1: Search Articles
-**User:**
+**User:** Mehmet is a clinical professor of medicine. He wants to conduct a thorough research on COVID19.
 
 **Preconditions:** User is logged in with valid username and password.
 
 **Scenario:**
 
+- He types "COVID19" in the search field.
+- He clicks the "Search" button.
+- The list of related articles are shown in the page below the search field.
+- He clicks on an article and gets redirected to a page that shows the full article.
+
 **Acceptance Criteria:**
+
+- Results include articles containing the term "COVID19".
+- In the result screen, title of the article, authors, year of publish, tags and Wikidata URL is returned for each related article.
+
 
 # Scenario 2: Search Articles using Multiple Keywords
 **User:** Cansu is a medical student who wants to become endocrinologist. She wants to research about a specific term related to thyroid.
@@ -24,7 +33,7 @@
 
 - Results include articles containing the term "arteria thyroidea inferior" with its words in order.
 - When clicked on, all articles direct to its related page.
--
+- In the result screen, title of the article, authors, year of publish, tags and Wikidata URL is returned for each related article.
 
 # Scenario 3: Tagging Articles
 **User:** 
