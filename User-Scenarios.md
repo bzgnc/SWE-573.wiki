@@ -36,10 +36,19 @@
 - In the result screen, title of the article, authors, year of publish, tags and Wikidata URL is returned for each related article.
 
 # 3. Tagging Articles
-**User:** 
+**User:** Faruk is a medical researcher that would like to investigate the effects of COVID19 on people who has asthma.
 
 **Preconditions:** User is logged in with valid username and password.
 
 **Scenario:**
 
+- He searches through the articles containing the keyword "asthma".
+- In the article details page, he finds out about a newly added article that is also related to COVID19.
+- He fills the "Tag Name" and the "Wikidata URL" fields
+- He clicks on "Tag the Article" button.
+
+
 **Acceptance Criteria:**
+
+- After clicking the button, article is tagged and the tag is shown in the article details page.
+- If the tag name is new, it is created. If it is an existing one, it is used without being replicated.
