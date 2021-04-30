@@ -24,7 +24,7 @@
 **Scenario:**
 
 - She clicks on the "Advanced Search" button.
-- Cansu writes "arteria thyroidea inferior" in search field.
+- Cansu writes "thyroidea inferior" in search field.
 - She clicks on the Search Button
 - The list of related articles are shown in the page below the search field.
 - She clicks on an article and gets redirected to a page that shows the full article.
