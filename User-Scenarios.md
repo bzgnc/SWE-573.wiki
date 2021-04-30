@@ -1,4 +1,4 @@
-# Scenario 1: Search Articles
+# 1. Search Articles
 **User:** Mehmet is a clinical professor of medicine. He wants to conduct a thorough research on COVID19.
 
 **Preconditions:** User is logged in with valid username and password.
@@ -16,7 +16,7 @@
 - In the result screen, title of the article, authors, year of publish, tags and Wikidata URL is returned for each related article.
 
 
-# Scenario 2: Search Articles using Multiple Keywords
+# 2. Search Articles using Multiple Keywords
 **User:** Cansu is a medical student who wants to become endocrinologist. She wants to research about a specific term related to thyroid.
 
 **Preconditions:** User is logged in with valid username and password.
@@ -35,7 +35,7 @@
 - When clicked on, all articles direct to its related page.
 - In the result screen, title of the article, authors, year of publish, tags and Wikidata URL is returned for each related article.
 
-# Scenario 3: Tagging Articles
+# 3. Tagging Articles
 **User:** 
 
 **Preconditions:** User is logged in with valid username and password.
