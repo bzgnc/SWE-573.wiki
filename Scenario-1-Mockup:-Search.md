@@ -10,7 +10,7 @@ If user does not have an account he/she can sign up from the sign up:
 
 ![Fig3](https://github.com/bzgnc/SWE-573/blob/master/Figures/figureSignup.PNG)
 
-After logging in and search for a single word term, results for the given time interval will appear:
+After logging in and search for a single word term, results among the specified field (title, author, journal, publish year etc.) for the given time interval will appear:
 
 ![Fig4](https://github.com/bzgnc/SWE-573/blob/master/Figures/Search1.PNG)
 
