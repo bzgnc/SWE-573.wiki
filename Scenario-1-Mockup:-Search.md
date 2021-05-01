@@ -13,3 +13,7 @@ If user does not have an account he/she can sign up from the sign up:
 After logging in and search for a single word term, results for the given time interval will appear:
 
 ![Fig4](https://github.com/bzgnc/SWE-573/blob/master/Figures/Search1.PNG)
+
+When user clicks on one of the articles, he/she will be redirected to the article details page:
+
+![Fig5](https://github.com/bzgnc/SWE-573/blob/master/Figures/ArticleDetail.PNG)
