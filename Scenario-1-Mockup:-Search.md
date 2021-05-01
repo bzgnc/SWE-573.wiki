@@ -4,8 +4,8 @@ User visits the homepage of the application:
 
 When tried to search, user will be redirected to log in page:
 
-![Fig2](https://github.com/bzgnc/SWE-573/blob/master/Figures/figureLogin.PNG)
+![Fig4](https://github.com/bzgnc/SWE-573/blob/master/Figures/figureLogin.PNG)
 
 If user does not have an account he/she can sign up from the sign up:
 
-![Fig2](https://github.com/bzgnc/SWE-573/blob/master/Figures/figureSignup.PNG)
+![Fig3](https://github.com/bzgnc/SWE-573/blob/master/Figures/figureSignup.PNG)
