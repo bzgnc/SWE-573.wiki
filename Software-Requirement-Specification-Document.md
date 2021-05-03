@@ -18,12 +18,13 @@ MedTagger is a web application that acts as a search engine for medical articles
 # 4. System Features
 
 1. Functional Requirements
+
    1. User will authenticate the application
 
-     1. User will be able to register to the system
+      1. User will be able to register to the system
 
-     2. Registered user will be able to login to the system
+      2. Registered user will be able to login to the system
 
-     3. Logged in user will be able to log out from the system 
+      3. Logged in user will be able to log out from the system 
 
 - Non-functional Requirements
