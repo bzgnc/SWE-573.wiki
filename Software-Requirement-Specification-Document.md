@@ -1,7 +1,25 @@
-# 1 INTRODUCTION
+# 1 Introduction
+- **Purpose**
 
-# 2. PRODUCT SCOPE
+The purpose of this document is to present a description of the MedTagger application. It will explain the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.
 
-# 3. INTENDED AUDIENCE
+- **Product Scope**
 
-# 4. SYSTEM FEATURES
+MedTagger is a web application that acts as a search engine for medical articles. It provides advanced search feature where it is possible to search under selected field(title, author, journal etc.) using multiple keywords for a selected time range. It also provides a tagging feature that allows user to annotate the articles he/she searches.  
+
+# 2. Intended Audience
+
+- Typical Users, such as medical students, who want to use the application for searching articles related to specific content.
+- Advanced/Professional Users, such as MDs or medical researchers, who want to use the application for a more detailed research on a specific topic.
+- Programmers who are interested in working on the project by further developing it or fix existing bugs.
+
+# 3. Intended Use
+
+# 4. System Features
+
+- Functional Requirements
+1. User will authenticate the application
+1.1 User will be able to register to the system
+1.2 Registered user will be able to login to the system
+1.3 Logged in user will be able to log out from the system 
+- Non-functional Requirements
