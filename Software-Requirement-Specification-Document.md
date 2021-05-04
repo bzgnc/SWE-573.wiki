@@ -15,6 +15,8 @@ MedTagger is a web application that acts as a search engine for medical articles
 
 # 3. Intended Use
 
+MedTagger is intended to provide a refined feature to search medical articles from PubMed for medical researchers, students and medical doctors. 
+
 # 4. System Features
 
 1. Functional Requirements
@@ -35,6 +37,22 @@ MedTagger is a web application that acts as a search engine for medical articles
 
       3. User shall specify the fields the keyword(s) will be searched.
 
-      4. Application shall display the title, authors, year of publish, journal and tags for articles containing the user provided keyword(s) 
+      4. Application shall display the title, authors, year of publish, journal and tags for articles containing the user provided keyword(s).
+
+   3. User shall add tags
+
+      1. User shall access to full article.
+
+      2. User shall add tag name.
+
+      3. User shall add Wikidata URL to annotate.
 
 - Non-functional Requirements
+
+    1. Application shall be a web application.
+
+    2. Entrez API shall be used to fetch the articles.
+
+    3. Search duration shall be less than 10 seconds.
+
+    4. Application shall not disclose private information regarding the users.
