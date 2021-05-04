@@ -35,7 +35,6 @@ MedTagger is a web application that acts as a search engine for medical articles
 
       3. User shall specify the fields the keyword(s) will be searched.
 
-
-      2. Application shall display the articles containing the user provided keyword(s) 
+      4. Application shall display the title, authors, year of publish, journal and tags for articles containing the user provided keyword(s) 
 
 - Non-functional Requirements
